@@ -1,0 +1,48 @@
+/* Create Case Page Specific Styles */
+
+.create-case-container {
+    max-width: 800px;
+    margin: 2rem auto;
+}
+
+.create-case-header {
+    margin-bottom: 1rem;
+}
+
+.create-case-description {
+    color: #6b7280;
+    margin-bottom: 2rem;
+}
+
+.create-case-form {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.form-helper-text {
+    color: #6b7280;
+    font-size: 0.875rem;
+}
+
+/* Info Box */
+.info-box {
+    background: #eff6ff;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+    font-size: 0.875rem;
+    color: #1e40af;
+}
+
+.info-box h4 {
+    margin-bottom: 0.5rem;
+    color: #1e40af;
+}
+
+.info-box ul {
+    margin-left: 1.5rem;
+    color: #374151;
+    line-height: 1.8;
+}

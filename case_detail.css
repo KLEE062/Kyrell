@@ -1,0 +1,153 @@
+/* Case Detail Page Specific Styles */
+
+.back-link {
+    color: #3b82f6;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.case-header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin-bottom: 1rem;
+}
+
+.case-date {
+    text-align: right;
+    color: #6b7280;
+    font-size: 0.875rem;
+}
+
+.case-title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.case-creator-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: #6b7280;
+    margin-bottom: 1rem;
+}
+
+.case-cover-image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.case-cover-placeholder {
+    width: 100%;
+    height: 400px;
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 5rem;
+}
+
+/* Main Content */
+.section-title {
+    margin-bottom: 1rem;
+}
+
+.case-description {
+    line-height: 1.8;
+    color: #374151;
+}
+
+.section-divider {
+    margin: 2rem 0;
+    border: none;
+    border-top: 1px solid #e5e7eb;
+}
+
+/* Donations List */
+.donations-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.donation-item {
+    padding: 1rem;
+    background: #f9fafb;
+    border-radius: 8px;
+    border-left: 4px solid #10b981;
+}
+
+.donation-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.donation-amount {
+    color: #10b981;
+}
+
+.donation-message {
+    color: #6b7280;
+    font-style: italic;
+}
+
+.donation-time {
+    color: #9ca3af;
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+}
+
+/* Sidebar */
+.funding-amount {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #3b82f6;
+    margin-bottom: 0.5rem;
+}
+
+.funding-goal {
+    color: #6b7280;
+}
+
+.funding-stats {
+    color: #6b7280;
+    font-size: 0.875rem;
+}
+
+.case-closed-notice {
+    padding: 1rem;
+    background: #fef3c7;
+    border-radius: 8px;
+    color: #92400e;
+}
+
+/* Share Section */
+.share-section {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background: #eff6ff;
+    border-radius: 8px;
+}
+
+.share-title {
+    margin-bottom: 0.5rem;
+    color: #1e40af;
+}
+
+.share-description {
+    color: #374151;
+    font-size: 0.875rem;
+    margin-bottom: 1rem;
+}
+
+.share-buttons {
+    display: flex;
+    gap: 0.5rem;
+}

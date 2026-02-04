@@ -1,0 +1,73 @@
+/* Login Page Specific Styles */
+
+/* Role Selection */
+.login-roles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+}
+
+.login-role-option {
+    padding: 0.75rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.login-role-option input[type="radio"] {
+    display: none;
+}
+
+.login-role-icon {
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+}
+
+.login-role-title {
+    display: block;
+    color: #1f2937;
+    font-size: 0.875rem;
+}
+
+/* Quick Login Tip */
+.login-tip {
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid #e5e7eb;
+}
+
+.login-tip-box {
+    background: #eff6ff;
+    padding: 1rem;
+    border-radius: 6px;
+    border-left: 3px solid #3b82f6;
+}
+
+.login-tip-title {
+    color: #1e40af;
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+}
+
+.login-tip-text {
+    color: #374151;
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+
+.login-warning {
+    color: #ef4444;
+    font-size: 0.75rem;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .login-roles {
+        grid-template-columns: 1fr;
+    }
+}

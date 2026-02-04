@@ -1,0 +1,147 @@
+/* About Us Page Specific Styles */
+
+/* Values Grid */
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.value-card {
+    padding: 1.5rem;
+    background: #d713b7ff;
+    border-radius: 8px;
+    border-left: 4px solid #3b82f6;
+}
+
+.value-card.blue {
+    border-left-color: #3b82f6;
+}
+
+.value-card.green {
+    border-left-color: #10b981;
+}
+
+.value-card.orange {
+    border-left-color: #f59e0b;
+}
+
+.value-card.purple {
+    border-left-color: #8b5cf6;
+}
+
+.value-card h3 {
+    margin-bottom: 0.5rem;
+}
+
+.value-card.blue h3 {
+    color: #3b82f6;
+}
+
+.value-card.green h3 {
+    color: #10b981;
+}
+
+.value-card.orange h3 {
+    color: #f59e0b;
+}
+
+.value-card.purple h3 {
+    color: #8b5cf6;
+}
+
+.value-card p {
+    color: #6b7280;
+}
+
+/* How It Works Steps */
+.steps-container {
+    display: grid;
+    gap: 2rem;
+}
+
+.step-item {
+    display: flex;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+.step-number {
+    min-width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.step-number.blue {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+}
+
+.step-number.green {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.step-number.orange {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+}
+
+.step-number.purple {
+    background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+}
+
+.step-content h3 {
+    margin-bottom: 0.5rem;
+}
+
+.step-content p {
+    color: #6b7280;
+    line-height: 1.6;
+}
+
+/* CTA Box */
+.about-cta {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: white;
+}
+
+.about-cta h2 {
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    color: white;
+}
+
+.about-cta p {
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    opacity: 0.95;
+}
+
+.about-cta-buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.about-cta .btn {
+    background: white;
+    color: #3b82f6;
+}
+
+.about-cta .btn-outline {
+    border-color: white;
+    color: white;
+    background: transparent;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+}

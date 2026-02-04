@@ -1,0 +1,62 @@
+/* Admin Dashboard Specific Styles */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.dashboard-header h1 {
+    margin: 0;
+}
+
+/* Admin Sections */
+.admin-sections {
+    margin-top: 2rem;
+}
+
+/* Badge Colors */
+.badge.badge-open {
+    background: #280776ff;
+    color: #1e40af;
+}
+
+.badge.badge-verified {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.badge.badge-in_progress {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.badge.badge-closed {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+.badge.badge-confirmed {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.badge.badge-pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+/* Action Forms */
+.inline-form {
+    display: inline;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+}

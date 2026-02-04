@@ -1,0 +1,60 @@
+/* Browse Cases Page Specific Styles */
+
+.page-header {
+    margin: 2rem 0 1rem;
+}
+
+.page-description {
+    color: #270786ff;
+    margin-bottom: 2rem;
+}
+
+/* Results Count */
+.results-count {
+    margin: 1rem 0;
+    color: #6b7280;
+}
+
+/* Case Card Elements */
+.case-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.case-meta {
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin-bottom: 0.5rem;
+}
+
+.case-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.case-time {
+    color: #6b7280;
+    font-size: 0.875rem;
+}
+
+/* Empty State */
+.empty-state {
+    background: white;
+    padding: 3rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(125, 4, 4, 0.1);
+    margin-top: 2rem;
+}
+
+.empty-state p {
+    color: #6b7280;
+    font-size: 1.125rem;
+}
+
+.empty-state .btn {
+    margin-top: 1rem;
+}

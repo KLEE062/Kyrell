@@ -1,0 +1,57 @@
+/* Register Page Specific Styles */
+
+/* Role Selection Cards */
+.role-selection {
+    display: grid;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+.role-option {
+    padding: 1rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: start;
+    gap: 0.75rem;
+    transition: all 0.3s;
+}
+
+.role-option input[type="radio"] {
+    margin-top: 0.25rem;
+}
+
+.role-option-content strong {
+    display: block;
+    color: #1f2937;
+    margin-bottom: 0.25rem;
+}
+
+.role-option-content small {
+    color: #6b7280;
+    line-height: 1.4;
+}
+
+/* Password Hint */
+.password-hint {
+    color: #6b7280;
+    font-size: 0.875rem;
+}
+
+/* Verification Notice */
+.verification-notice {
+    background: #eff6ff;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-bottom: 1.5rem;
+    font-size: 0.875rem;
+    color: #1e40af;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .role-option {
+        padding: 0.75rem;
+    }
+}

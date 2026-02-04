@@ -1,0 +1,113 @@
+/* Admin User Management Specific Styles */
+
+.page-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem 0 1rem;
+}
+
+/* User Table Specific */
+.user-avatar-cell {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.user-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-badge {
+    font-size: 0.7rem;
+}
+
+/* Action Buttons Group */
+.action-buttons {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+/* Role Modal */
+.role-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+    padding: 2rem;
+}
+
+.role-modal-content {
+    max-width: 400px;
+    margin: 5rem auto;
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.role-modal h3 {
+    margin-bottom: 1rem;
+}
+
+.role-modal-description {
+    color: #6b7280;
+    margin-bottom: 1.5rem;
+}
+
+.role-modal-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.role-modal-buttons .btn {
+    flex: 1;
+}
+
+/* Pending Notice */
+.pending-notice {
+    margin-top: 2rem;
+    background: #fef3c7;
+    padding: 1.5rem;
+    border-radius: 12px;
+    border-left: 4px solid #f59e0b;
+}
+
+.pending-notice h3 {
+    margin-bottom: 0.5rem;
+    color: #92400e;
+}
+
+.pending-notice p {
+    color: #92400e;
+    margin-bottom: 1rem;
+}
+
+.pending-notice p:last-child {
+    font-size: 0.875rem;
+    margin-bottom: 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .page-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+    }
+    
+    .role-modal {
+        padding: 1rem;
+    }
+}
